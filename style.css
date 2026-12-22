@@ -1,15 +1,18 @@
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+body {
+    --y: 1vh;
+    overflow-x: hidden;
+}
 
 .글자들 {
     position: relative;
     width: 100%;
-    height: 420vh;
+    height: calc(420 * var(--y));
     overflow: hidden;
     background-color: transparent;
 }
@@ -17,9 +20,9 @@
 .팬손잡이 {
     position: absolute;
     left: -10vw;
-    bottom: 34vh;
+    bottom: calc(34 * var(--y));
     width: 40vw;
-    height: 7vh;
+    height: calc(7 * var(--y));
     background-color: #080808;
     transform: rotate(-4deg);
 }
@@ -27,15 +30,16 @@
 .팬몸체 {
     position: absolute;
     left: 27vw;
-    bottom: 27vh;
+    bottom: calc(27 * var(--y));
     width: 61vw;
-    height: 26vh;
+    height: calc(26 * var(--y));
     background-color: #080808;
     transform: rotate(-4deg);
 }
 
 p {
     position: absolute;
+    top: calc(var(--top) * var(--y));
     padding: 1vw 2vw;
     border: 1px solid #000000;
     background-color: #FFFFFF;
@@ -50,7 +54,7 @@ p {
 h1 {
     position: absolute;
     left: 5vw;
-    top: 8vh;
+    top: calc(8 * var(--y));
     font-family: sans-serif;
     font-size: 10vw;
     font-weight: 900;
@@ -58,106 +62,106 @@ h1 {
     transform: rotate(-9deg);
 }
 
-.가물가물 { left: 25vw; top: 27vh; font-size: 2vw; transform: rotate(-12deg); opacity: 0.7; font-weight: 400; }
-.간질간질 { left: 57vw; top: 14vh; font-size: 2vw; transform: rotate(-39deg); font-family: serif; font-weight: 400; }
-.개굴개굴 { left: 70vw; top: 30vh; font-size: 2vw; transform: rotate(-7deg); letter-spacing: 1vw; font-weight: 900; }
-.갸웃갸웃 { left: 75vw; top: 31vh; font-size: 2vw; transform: rotate(28deg); writing-mode: vertical-rl; font-weight: 400; }
-.건들건들 { left: 37vw; top: 40vh; font-size: 2vw; transform: rotate(16deg); font-weight: 400; }
-.구불구불 { left: 26vw; top: 46vh; font-size: 2vw; transform: rotate(9deg); font-family: serif; font-weight: 400; }
-.굽이굽이 { left: 62vw; top: 47vh; font-size: 1vw; transform: rotate(78deg); font-family: serif; }
-.기웃기웃 { left: 37vw; top: 50vh; font-size: 1vw; transform: rotate(24deg); font-weight: 400; }
-.길쭉길쭉 { left: 82vw; top: 56vh; font-size: 2vw; transform: rotate(-22deg) scaleX(0.5); font-family: serif; font-weight: 400; }
-.까딱까딱 { left: 55vw; top: 58vh; font-size: 2vw; transform: rotate(15deg); font-weight: 400; }
-.까칠까칠 { left: 28vw; top: 59vh; font-size: 2vw; transform: rotate(-5deg); font-weight: 900; }
-.깜빡깜빡 { left: 20vw; top: 65vh; font-size: 1vw; transform: rotate(19deg); opacity: 0.7; }
-.깡충깡충 { left: 53vw; top: 73vh; font-size: 2vw; transform: rotate(-20deg); font-weight: 900; }
-.껑충껑충 { left: 31vw; top: 71vh; font-size: 2vw; transform: rotate(4deg); letter-spacing: 1vw; }
-.꼬깃꼬깃 { left: 69vw; top: 75vh; font-size: 1vw; transform: rotate(-2deg); font-weight: 900; }
-.꼬불꼬불 { left: 46vw; top: 79vh; font-size: 3vw; transform: rotate(26deg); font-family: serif; font-weight: 400; }
-.꼬질꼬질 { left: 25vw; top: 90vh; font-size: 4vw; transform: rotate(-26deg); writing-mode: vertical-rl; font-weight: 400; }
-.꾸물꾸물 { left: 60vw; top: 87vh; font-size: 5vw; transform: rotate(-8deg); font-family: serif; font-weight: 400; }
-.꿈벅꿈벅 { left: 30vw; top: 94vh; font-size: 2vw; transform: rotate(20deg); opacity: 0.7; }
-.꿈틀꿈틀 { left: 76vw; top: 95vh; font-size: 5vw; transform: rotate(-56deg); font-family: serif; font-weight: 400; }
-.끄덕끄덕 { left: 54vw; top: 97vh; font-size: 5vw; transform: rotate(-15deg); font-weight: 900; }
-.나풀나풀 { left: 78vw; top: 120vh; font-size: 5vw; transform: rotate(20deg); font-family: serif; font-weight: 400; }
-.낼름낼름 { left: 9vw; top: 110vh; font-size: 3vw; transform: rotate(-12deg); font-family: serif; font-weight: 400; }
-.넘실넘실 { left: 43vw; top: 115vh; font-size: 3vw; transform: rotate(10deg); font-family: serif; font-weight: 400; }
-.느글느글 { left: 25vw; top: 117vh; font-size: 2vw; transform: rotate(20deg); letter-spacing: 1vw; font-weight: 400; }
-.느릿느릿 { left: 77vw; top: 118vh; font-size: 2vw; transform: rotate(-1deg) scaleX(1.5); font-family: serif; font-weight: 400; }
-.다닥다닥 { left: 41vw; top: 125vh; font-size: 5vw; transform: rotate(-23deg) scaleX(0.7); font-weight: 900; letter-spacing: -0.6vw; }
-.달랑달랑 { left: 25vw; top: 125vh; font-size: 2vw; transform: rotate(-17deg); font-family: serif; font-weight: 400; }
-.대롱대롱 { left: 68vw; top: 136vh; font-size: 5vw; transform: rotate(4deg) scaleX(0.5); font-family: serif; font-weight: 400; }
-.덕지덕지 { left: 40vw; top: 134vh; font-size: 1vw; transform: rotate(7deg); writing-mode: vertical-rl; font-weight: 900; }
-.덜컹덜컹 { left: 72vw; top: 160vh; font-size: 2vw; transform: rotate(-12deg); font-weight: 900; }
-.데굴데굴 { left: 57vw; top: 150vh; font-size: 2vw; transform: rotate(-28deg); font-family: serif; font-weight: 400; }
-.동글동글 { left: 28vw; top: 143vh; font-size: 4vw; transform: rotate(35deg); font-weight: 400; }
-.둥실둥실 { left: 15vw; top: 149vh; font-size: 2vw; transform: rotate(27deg); font-family: serif; font-weight: 400; }
-.뒤뚱뒤뚱 { left: 48vw; top: 153vh; font-size: 2vw; transform: rotate(-16deg); font-weight: 900; }
-.들썩들썩 { left: 30vw; top: 160vh; font-size: 3vw; transform: rotate(23deg); letter-spacing: 1vw; font-weight: 900; }
-.듬성듬성 { left: 75vw; top: 162vh; font-size: 3vw; transform: rotate(-28deg); letter-spacing: 1vw; font-weight: 400; }
-.따끈따끈 { left: 36vw; top: 166vh; font-size: 2vw; transform: rotate(-12deg); font-weight: 700; }
-.똑딱똑딱 { left: 19vw; top: 171vh; font-size: 5vw; transform: rotate(8deg); font-weight: 900; }
-.말랑말랑 { left: 63vw; top: 174vh; font-size: 2vw; transform: rotate(8deg); font-family: serif; font-weight: 400; }
-.매끈매끈 { left: 35vw; top: 181vh; font-size: 1vw; transform: rotate(12deg); font-family: serif; font-weight: 400; }
-.맨들맨들 { left: 79vw; top: 183vh; font-size: 2vw; transform: rotate(4deg); font-weight: 400; }
-.머뭇머뭇 { left: 53vw; top: 188vh; font-size: 4vw; transform: rotate(21deg); writing-mode: vertical-rl; font-weight: 400; }
-.멀뚱멀뚱 { left: 24vw; top: 199vh; font-size: 2vw; transform: rotate(2deg); font-weight: 400; }
-.모락모락 { left: 20vw; top: 195vh; font-size: 3vw; transform: rotate(46deg); font-family: serif; font-weight: 400; opacity: 0.7; }
-.물렁물렁 { left: 60vw; top: 197vh; font-size: 2vw; transform: rotate(-23deg); font-family: serif; font-weight: 400; }
-.뭉게뭉게 { left: 31vw; top: 210vh; font-size: 2vw; transform: rotate(-15deg); letter-spacing: 1vw; font-family: serif; font-weight: 400; }
-.미끌미끌 { left: 75vw; top: 210vh; font-size: 2vw; transform: rotate(-28deg); font-family: serif; font-weight: 400; }
-.바글바글 { left: 36vw; top: 201vh; font-size: 4vw; transform: rotate(26deg) scaleX(0.7); font-weight: 900; letter-spacing: -0.5vw; }
-.바들바들 { left: 17vw; top: 218vh; font-size: 2vw; transform: rotate(-20deg); font-family: serif; font-weight: 400; }
-.바삭바삭 { left: 68vw; top: 225vh; font-size: 1vw; transform: rotate(-19deg); font-weight: 900; }
-.반들반들 { left: 37vw; top: 221vh; font-size: 5vw; transform: rotate(22deg); font-weight: 400; }
-.반짝반짝 { left: 79vw; top: 234vh; font-size: 1vw; transform: rotate(-16deg); font-family: serif; font-weight: 400; }
-.방긋방긋 { left: 50vw; top: 237vh; font-size: 2vw; transform: rotate(-24deg); font-family: serif; font-weight: 400; }
-.버둥버둥 { left: 24vw; top: 242vh; font-size: 5vw; transform: rotate(69deg); font-weight: 900; }
-.번쩍번쩍 { left: 15vw; top: 242vh; font-size: 3vw; transform: rotate(10deg); writing-mode: vertical-rl; font-weight: 900; }
-.보들보들 { left: 51vw; top: 244vh; font-size: 4vw; transform: rotate(14deg); font-family: serif; font-weight: 400; }
-.볼록볼록 { left: 27vw; top: 247vh; font-size: 1vw; transform: rotate(-8deg); letter-spacing: 1vw; font-weight: 400; }
-.봉긋봉긋 { left: 72vw; top: 257vh; font-size: 2vw; transform: rotate(16deg); font-family: serif; font-weight: 400; }
-.불쑥불쑥 { left: 39vw; top: 259vh; font-size: 5vw; transform: rotate(-9deg); font-weight: 900; }
-.비실비실 { left: 17vw; top: 260vh; font-size: 2vw; transform: rotate(7deg) scaleX(0.5); font-family: serif; font-weight: 400; }
-.비틀비틀 { left: 68vw; top: 261vh; font-size: 2vw; transform: rotate(-27deg); font-family: serif; font-weight: 400; }
-.빙글빙글 { left: 39vw; top: 272vh; font-size: 5vw; transform: rotate(45deg); font-family: serif; font-weight: 400; }
-.뽀득뽀득 { left: 79vw; top: 270vh; font-size: 2vw; transform: rotate(-11deg); font-weight: 700; }
-.뾰족뾰족 { left: 56vw; top: 282vh; font-size: 5vw; transform: rotate(29deg) scaleX(0.3); font-family: serif; font-weight: 400; }
-.뿌직뿌직 { left: 31vw; top: 282vh; font-size: 5vw; transform: rotate(4deg); font-weight: 900; }
-.삐뚤삐뚤 { left: 36vw; top: 310vh; font-size: 3vw; transform: rotate(39deg); font-family: serif; font-weight: 400; }
-.삐죽삐죽 { left: 59vw; top: 308vh; font-size: 3vw; transform: rotate(-7deg); font-family: serif; font-weight: 400; }
-.사각사각 { left: 51vw; top: 310vh; font-size: 3vw; transform: rotate(21deg); writing-mode: vertical-rl; font-weight: 400; }
-.사뿐사뿐 { left: 72vw; top: 289vh; font-size: 1.5vw; letter-spacing: 2vw; transform: rotate(-58deg); font-family: serif; font-weight: 400; }
-.살랑살랑 { left: 52vw; top: 301vh; font-size: 3vw; transform: rotate(-24deg); font-family: serif; font-weight: 400; }
-.생글생글 { left: 67vw; top: 317vh; font-size: 3vw; transform: rotate(11deg); font-family: serif; font-weight: 400; }
-.시끌시끌 { left: 41vw; top: 319vh; font-size: 4vw; transform: rotate(1deg); font-weight: 900; }
-.얼룩덜룩 { left: 38vw; top: 317vh; font-size: 2vw; transform: rotate(3deg); font-weight: 700; }
-.엉금엉금 { left: 58vw; top: 322vh; font-size: 1vw; transform: rotate(18deg); font-family: serif; font-weight: 400; }
-.오돌토돌 { left: 67vw; top: 322vh; font-size: 2vw; transform: rotate(20deg); font-weight: 700; }
-.울긋불긋 { left: 35vw; top: 320vh; font-size: 2vw; transform: rotate(-21deg); font-weight: 700; }
-.울퉁불퉁 { left: 65vw; top: 323vh; font-size: 3vw; transform: rotate(5deg); letter-spacing: 1vw; font-weight: 900; }
-.지글지글 { left: 67vw; top: 324vh; font-size: 5vw; transform: rotate(-28deg); writing-mode: vertical-rl; font-weight: 900; }
-.쭈글쭈글 { left: 34vw; top: 327vh; font-size: 1vw; transform: rotate(18deg); font-family: serif; font-weight: 400; }
-.쭈뼛쭈뼛 { left: 54vw; top: 332vh; font-size: 2vw; transform: rotate(-25deg); font-family: serif; font-weight: 400; }
-.찐득찐득 { left: 71vw; top: 329vh; font-size: 5vw; transform: rotate(27deg); font-weight: 900; }
-.찰랑찰랑 { left: 42vw; top: 335vh; font-size: 2vw; transform: rotate(-23deg); font-family: serif; font-weight: 400; }
-.찰칵찰칵 { left: 78vw; top: 337vh; font-size: 1vw; transform: rotate(17deg); font-weight: 900; }
-.출렁출렁 { left: 33vw; top: 332vh; font-size: 5vw; transform: rotate(-14deg); font-family: serif; font-weight: 400; }
-.콜록콜록 { left: 58vw; top: 336vh; font-size: 1vw; transform: rotate(-3deg); font-weight: 700; }
-.타닥타닥 { left: 72vw; top: 335vh; font-size: 5vw; transform: rotate(-29deg); font-weight: 900; }
-.탱글탱글 { left: 35vw; top: 338vh; font-size: 2vw; transform: rotate(-23deg); letter-spacing: 1vw; font-weight: 400; }
-.터덜터덜 { left: 60vw; top: 344vh; font-size: 2vw; transform: rotate(-19deg); font-weight: 700; }
-.터벅터벅 { left: 46vw; top: 343vh; font-size: 3vw; transform: rotate(1deg); font-weight: 900; }
-.팔랑팔랑 { left: 75vw; top: 345vh; font-size: 1vw; transform: rotate(-7deg); font-family: serif; font-weight: 400; }
-.펄럭펄럭 { left: 33vw; top: 350vh; font-size: 2vw; transform: rotate(1deg); writing-mode: vertical-rl; font-family: serif; font-weight: 400; }
-.포슬포슬 { left: 56vw; top: 351vh; font-size: 3vw; transform: rotate(-1deg); font-family: serif; font-weight: 400; }
-.폴짝폴짝 { left: 42vw; top: 353vh; font-size: 2vw; transform: rotate(19deg); font-weight: 700; }
-.푹신푹신 { left: 76vw; top: 354vh; font-size: 5vw; transform: rotate(4deg); font-family: sans-serif; font-weight: 400; }
-.풍덩풍덩 { left: 27vw; top: 355vh; font-size: 4vw; transform: rotate(11deg); font-weight: 900; }
-.하늘하늘 { left: 48vw; top: 356vh; font-size: 4vw; transform: rotate(-9deg); font-family: serif; font-weight: 400; }
-.휘청휘청 { left: 70vw; top: 357vh; font-size: 2vw; transform: rotate(27deg); letter-spacing: 1vw; font-family: serif; font-weight: 400; }
-.희끗희끗 { left: 33vw; top: 358vh; font-size: 2vw; transform: rotate(28deg); opacity: 0.7; font-weight: 400; }
-.힐끔힐끔 { left: 64vw; top: 359vh; font-size: 2vw; transform: rotate(19deg); font-family: serif; font-weight: 400; }
+.가물가물 { left: 25vw; --top: 27; font-size: 2vw; transform: rotate(-12deg); opacity: 0.7; font-weight: 400; }
+.간질간질 { left: 57vw; --top: 14; font-size: 2vw; transform: rotate(-39deg); font-family: serif; font-weight: 400; }
+.개굴개굴 { left: 70vw; --top: 30; font-size: 2vw; transform: rotate(-7deg); letter-spacing: 1vw; font-weight: 900; }
+.갸웃갸웃 { left: 75vw; --top: 31; font-size: 2vw; transform: rotate(28deg); writing-mode: vertical-rl; font-weight: 400; }
+.건들건들 { left: 37vw; --top: 40; font-size: 2vw; transform: rotate(16deg); font-weight: 400; }
+.구불구불 { left: 26vw; --top: 46; font-size: 2vw; transform: rotate(9deg); font-family: serif; font-weight: 400; }
+.굽이굽이 { left: 62vw; --top: 47; font-size: 1vw; transform: rotate(78deg); font-family: serif; }
+.기웃기웃 { left: 37vw; --top: 50; font-size: 1vw; transform: rotate(24deg); font-weight: 400; }
+.길쭉길쭉 { left: 82vw; --top: 56; font-size: 2vw; transform: rotate(-22deg) scaleX(0.5); font-family: serif; font-weight: 400; }
+.까딱까딱 { left: 55vw; --top: 58; font-size: 2vw; transform: rotate(15deg); font-weight: 400; }
+.까칠까칠 { left: 28vw; --top: 59; font-size: 2vw; transform: rotate(-5deg); font-weight: 900; }
+.깜빡깜빡 { left: 20vw; --top: 65; font-size: 1vw; transform: rotate(19deg); opacity: 0.7; }
+.깡충깡충 { left: 53vw; --top: 73; font-size: 2vw; transform: rotate(-20deg); font-weight: 900; }
+.껑충껑충 { left: 31vw; --top: 71; font-size: 2vw; transform: rotate(4deg); letter-spacing: 1vw; }
+.꼬깃꼬깃 { left: 69vw; --top: 75; font-size: 1vw; transform: rotate(-2deg); font-weight: 900; }
+.꼬불꼬불 { left: 46vw; --top: 79; font-size: 3vw; transform: rotate(26deg); font-family: serif; font-weight: 400; }
+.꼬질꼬질 { left: 25vw; --top: 90; font-size: 4vw; transform: rotate(-26deg); writing-mode: vertical-rl; font-weight: 400; }
+.꾸물꾸물 { left: 60vw; --top: 87; font-size: 5vw; transform: rotate(-8deg); font-family: serif; font-weight: 400; }
+.꿈벅꿈벅 { left: 30vw; --top: 94; font-size: 2vw; transform: rotate(20deg); opacity: 0.7; }
+.꿈틀꿈틀 { left: 76vw; --top: 95; font-size: 5vw; transform: rotate(-56deg); font-family: serif; font-weight: 400; }
+.끄덕끄덕 { left: 54vw; --top: 97; font-size: 5vw; transform: rotate(-15deg); font-weight: 900; }
+.나풀나풀 { left: 78vw; --top: 120; font-size: 5vw; transform: rotate(20deg); font-family: serif; font-weight: 400; }
+.낼름낼름 { left: 9vw; --top: 110; font-size: 3vw; transform: rotate(-12deg); font-family: serif; font-weight: 400; }
+.넘실넘실 { left: 43vw; --top: 115; font-size: 3vw; transform: rotate(10deg); font-family: serif; font-weight: 400; }
+.느글느글 { left: 25vw; --top: 117; font-size: 2vw; transform: rotate(20deg); letter-spacing: 1vw; font-weight: 400; }
+.느릿느릿 { left: 77vw; --top: 118; font-size: 2vw; transform: rotate(-1deg) scaleX(1.5); font-family: serif; font-weight: 400; }
+.다닥다닥 { left: 41vw; --top: 125; font-size: 5vw; transform: rotate(-23deg) scaleX(0.7); font-weight: 900; letter-spacing: -0.6vw; }
+.달랑달랑 { left: 25vw; --top: 125; font-size: 2vw; transform: rotate(-17deg); font-family: serif; font-weight: 400; }
+.대롱대롱 { left: 68vw; --top: 136; font-size: 5vw; transform: rotate(4deg) scaleX(0.5); font-family: serif; font-weight: 400; }
+.덕지덕지 { left: 40vw; --top: 134; font-size: 1vw; transform: rotate(7deg); writing-mode: vertical-rl; font-weight: 900; }
+.덜컹덜컹 { left: 72vw; --top: 160; font-size: 2vw; transform: rotate(-12deg); font-weight: 900; }
+.데굴데굴 { left: 57vw; --top: 150; font-size: 2vw; transform: rotate(-28deg); font-family: serif; font-weight: 400; }
+.동글동글 { left: 28vw; --top: 143; font-size: 4vw; transform: rotate(35deg); font-weight: 400; }
+.둥실둥실 { left: 15vw; --top: 149; font-size: 2vw; transform: rotate(27deg); font-family: serif; font-weight: 400; }
+.뒤뚱뒤뚱 { left: 48vw; --top: 153; font-size: 2vw; transform: rotate(-16deg); font-weight: 900; }
+.들썩들썩 { left: 30vw; --top: 160; font-size: 3vw; transform: rotate(23deg); letter-spacing: 1vw; font-weight: 900; }
+.듬성듬성 { left: 75vw; --top: 162; font-size: 3vw; transform: rotate(-28deg); letter-spacing: 1vw; font-weight: 400; }
+.따끈따끈 { left: 36vw; --top: 166; font-size: 2vw; transform: rotate(-12deg); font-weight: 700; }
+.똑딱똑딱 { left: 19vw; --top: 171; font-size: 5vw; transform: rotate(8deg); font-weight: 900; }
+.말랑말랑 { left: 63vw; --top: 174; font-size: 2vw; transform: rotate(8deg); font-family: serif; font-weight: 400; }
+.매끈매끈 { left: 35vw; --top: 181; font-size: 1vw; transform: rotate(12deg); font-family: serif; font-weight: 400; }
+.맨들맨들 { left: 79vw; --top: 183; font-size: 2vw; transform: rotate(4deg); font-weight: 400; }
+.머뭇머뭇 { left: 53vw; --top: 188; font-size: 4vw; transform: rotate(21deg); writing-mode: vertical-rl; font-weight: 400; }
+.멀뚱멀뚱 { left: 24vw; --top: 199; font-size: 2vw; transform: rotate(2deg); font-weight: 400; }
+.모락모락 { left: 20vw; --top: 195; font-size: 3vw; transform: rotate(46deg); font-family: serif; font-weight: 400; opacity: 0.7; }
+.물렁물렁 { left: 60vw; --top: 197; font-size: 2vw; transform: rotate(-23deg); font-family: serif; font-weight: 400; }
+.뭉게뭉게 { left: 31vw; --top: 210; font-size: 2vw; transform: rotate(-15deg); letter-spacing: 1vw; font-family: serif; font-weight: 400; }
+.미끌미끌 { left: 75vw; --top: 210; font-size: 2vw; transform: rotate(-28deg); font-family: serif; font-weight: 400; }
+.바글바글 { left: 36vw; --top: 201; font-size: 4vw; transform: rotate(26deg) scaleX(0.7); font-weight: 900; letter-spacing: -0.5vw; }
+.바들바들 { left: 17vw; --top: 218; font-size: 2vw; transform: rotate(-20deg); font-family: serif; font-weight: 400; }
+.바삭바삭 { left: 68vw; --top: 225; font-size: 1vw; transform: rotate(-19deg); font-weight: 900; }
+.반들반들 { left: 37vw; --top: 221; font-size: 5vw; transform: rotate(22deg); font-weight: 400; }
+.반짝반짝 { left: 79vw; --top: 234; font-size: 1vw; transform: rotate(-16deg); font-family: serif; font-weight: 400; }
+.방긋방긋 { left: 50vw; --top: 237; font-size: 2vw; transform: rotate(-24deg); font-family: serif; font-weight: 400; }
+.버둥버둥 { left: 24vw; --top: 242; font-size: 5vw; transform: rotate(69deg); font-weight: 900; }
+.번쩍번쩍 { left: 15vw; --top: 242; font-size: 3vw; transform: rotate(10deg); writing-mode: vertical-rl; font-weight: 900; }
+.보들보들 { left: 51vw; --top: 244; font-size: 4vw; transform: rotate(14deg); font-family: serif; font-weight: 400; }
+.볼록볼록 { left: 27vw; --top: 247; font-size: 1vw; transform: rotate(-8deg); letter-spacing: 1vw; font-weight: 400; }
+.봉긋봉긋 { left: 72vw; --top: 257; font-size: 2vw; transform: rotate(16deg); font-family: serif; font-weight: 400; }
+.불쑥불쑥 { left: 39vw; --top: 259; font-size: 5vw; transform: rotate(-9deg); font-weight: 900; }
+.비실비실 { left: 17vw; --top: 260; font-size: 2vw; transform: rotate(7deg) scaleX(0.5); font-family: serif; font-weight: 400; }
+.비틀비틀 { left: 68vw; --top: 261; font-size: 2vw; transform: rotate(-27deg); font-family: serif; font-weight: 400; }
+.빙글빙글 { left: 39vw; --top: 272; font-size: 5vw; transform: rotate(45deg); font-family: serif; font-weight: 400; }
+.뽀득뽀득 { left: 79vw; --top: 270; font-size: 2vw; transform: rotate(-11deg); font-weight: 700; }
+.뾰족뾰족 { left: 56vw; --top: 282; font-size: 5vw; transform: rotate(29deg) scaleX(0.3); font-family: serif; font-weight: 400; }
+.뿌직뿌직 { left: 31vw; --top: 282; font-size: 5vw; transform: rotate(4deg); font-weight: 900; }
+.삐뚤삐뚤 { left: 36vw; --top: 310; font-size: 3vw; transform: rotate(39deg); font-family: serif; font-weight: 400; }
+.삐죽삐죽 { left: 59vw; --top: 308; font-size: 3vw; transform: rotate(-7deg); font-family: serif; font-weight: 400; }
+.사각사각 { left: 51vw; --top: 310; font-size: 3vw; transform: rotate(21deg); writing-mode: vertical-rl; font-weight: 400; }
+.사뿐사뿐 { left: 72vw; --top: 289; font-size: 1.5vw; letter-spacing: 2vw; transform: rotate(-58deg); font-family: serif; font-weight: 400; }
+.살랑살랑 { left: 52vw; --top: 301; font-size: 3vw; transform: rotate(-24deg); font-family: serif; font-weight: 400; }
+.생글생글 { left: 67vw; --top: 317; font-size: 3vw; transform: rotate(11deg); font-family: serif; font-weight: 400; }
+.시끌시끌 { left: 41vw; --top: 319; font-size: 4vw; transform: rotate(1deg); font-weight: 900; }
+.얼룩덜룩 { left: 38vw; --top: 317; font-size: 2vw; transform: rotate(3deg); font-weight: 700; }
+.엉금엉금 { left: 58vw; --top: 322; font-size: 1vw; transform: rotate(18deg); font-family: serif; font-weight: 400; }
+.오돌토돌 { left: 67vw; --top: 322; font-size: 2vw; transform: rotate(20deg); font-weight: 700; }
+.울긋불긋 { left: 35vw; --top: 320; font-size: 2vw; transform: rotate(-21deg); font-weight: 700; }
+.울퉁불퉁 { left: 65vw; --top: 323; font-size: 3vw; transform: rotate(5deg); letter-spacing: 1vw; font-weight: 900; }
+.지글지글 { left: 67vw; --top: 324; font-size: 5vw; transform: rotate(-28deg); writing-mode: vertical-rl; font-weight: 900; }
+.쭈글쭈글 { left: 34vw; --top: 327; font-size: 1vw; transform: rotate(18deg); font-family: serif; font-weight: 400; }
+.쭈뼛쭈뼛 { left: 54vw; --top: 332; font-size: 2vw; transform: rotate(-25deg); font-family: serif; font-weight: 400; }
+.찐득찐득 { left: 71vw; --top: 329; font-size: 5vw; transform: rotate(27deg); font-weight: 900; }
+.찰랑찰랑 { left: 42vw; --top: 335; font-size: 2vw; transform: rotate(-23deg); font-family: serif; font-weight: 400; }
+.찰칵찰칵 { left: 78vw; --top: 337; font-size: 1vw; transform: rotate(17deg); font-weight: 900; }
+.출렁출렁 { left: 33vw; --top: 332; font-size: 5vw; transform: rotate(-14deg); font-family: serif; font-weight: 400; }
+.콜록콜록 { left: 58vw; --top: 336; font-size: 1vw; transform: rotate(-3deg); font-weight: 700; }
+.타닥타닥 { left: 72vw; --top: 335; font-size: 5vw; transform: rotate(-29deg); font-weight: 900; }
+.탱글탱글 { left: 35vw; --top: 338; font-size: 2vw; transform: rotate(-23deg); letter-spacing: 1vw; font-weight: 400; }
+.터덜터덜 { left: 60vw; --top: 344; font-size: 2vw; transform: rotate(-19deg); font-weight: 700; }
+.터벅터벅 { left: 46vw; --top: 343; font-size: 3vw; transform: rotate(1deg); font-weight: 900; }
+.팔랑팔랑 { left: 75vw; --top: 345; font-size: 1vw; transform: rotate(-7deg); font-family: serif; font-weight: 400; }
+.펄럭펄럭 { left: 33vw; --top: 350; font-size: 2vw; transform: rotate(1deg); writing-mode: vertical-rl; font-family: serif; font-weight: 400; }
+.포슬포슬 { left: 56vw; --top: 351; font-size: 3vw; transform: rotate(-1deg); font-family: serif; font-weight: 400; }
+.폴짝폴짝 { left: 42vw; --top: 353; font-size: 2vw; transform: rotate(19deg); font-weight: 700; }
+.푹신푹신 { left: 76vw; --top: 354; font-size: 5vw; transform: rotate(4deg); font-family: sans-serif; font-weight: 400; }
+.풍덩풍덩 { left: 27vw; --top: 355; font-size: 4vw; transform: rotate(11deg); font-weight: 900; }
+.하늘하늘 { left: 48vw; --top: 356; font-size: 4vw; transform: rotate(-9deg); font-family: serif; font-weight: 400; }
+.휘청휘청 { left: 70vw; --top: 357; font-size: 2vw; transform: rotate(27deg); letter-spacing: 1vw; font-family: serif; font-weight: 400; }
+.희끗희끗 { left: 33vw; --top: 358; font-size: 2vw; transform: rotate(28deg); opacity: 0.7; font-weight: 400; }
+.힐끔힐끔 { left: 64vw; --top: 359; font-size: 2vw; transform: rotate(19deg); font-family: serif; font-weight: 400; }
 
 .동글동글,
 .빙글빙글 {
@@ -213,4 +217,16 @@ h1 {
 .팔랑팔랑 span:nth-child(even) {
     display: inline-block;
     transform: rotate(-20deg);
+}
+
+@media screen and (max-aspect-ratio: 4/3) {
+    body {
+        --y: calc(3vw / 4);
+    }
+}
+
+@media screen and (min-aspect-ratio: 2/1) {
+    body {
+        --y: calc(1vw / 2);
+    }
 }
