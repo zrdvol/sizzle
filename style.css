@@ -230,3 +230,19 @@ h1 {
         --y: calc(1vw / 2);
     }
 }
+
+.글자들 .팬몸체,
+.글자들 .팬손잡이 {
+    translate: 0 clamp(-18vh, calc(24vh - 18vw), 0px);
+    pointer-events: none;
+}
+
+.글자들 > p {
+    transition: scale 0.15s cubic-bezier(0.2, 0.8, 0.3, 1.5);
+    transform-origin: center;
+}
+
+.글자들 > p:hover {
+    scale: 1.35;
+    z-index: 100;
+}

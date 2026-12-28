@@ -141,6 +141,71 @@
     <p class="힐끔힐끔">힐끔힐끔</p>
 
 </section>
+<script>
+    const words = document.querySelectorAll(".글자들 > p");
+    const sound = new Audio("sizzle.mp3");
 
+    sound.preload = "auto";
+    sound.loop = true;
+    sound.volume = 0.35;
+    sound.load();
+
+    let fade;
+    let hovering = false;
+
+    sound.addEventListener("loadedmetadata", () => {
+        sound.currentTime = 2;
+    });
+
+    function playSound() {
+        clearInterval(fade);
+
+        sound.volume = 0.35;
+        sound.play().catch(() => {});
+    }
+
+    function stopSound() {
+        clearInterval(fade);
+
+        fade = setInterval(() => {
+            if (sound.volume <= 0.03) {
+                clearInterval(fade);
+                sound.pause();
+                sound.currentTime = 2;
+                sound.volume = 0;
+            } else {
+                sound.volume *= 0.6;
+            }
+        }, 10);
+    }
+
+    words.forEach(word => {
+        word.addEventListener("mouseenter", () => {
+            hovering = true;
+            playSound();
+        });
+
+        word.addEventListener("mouseleave", () => {
+            hovering = false;
+            stopSound();
+        });
+    });
+
+    document.addEventListener("click", () => {
+        if (hovering) {
+            playSound();
+        } else {
+            sound.volume = 0;
+            sound.play().then(() => {
+                if (!hovering) sound.pause();
+            }).catch(() => {});
+        }
+    }, { once: true });
+
+    window.addEventListener("blur", () => {
+        hovering = false;
+        stopSound();
+    });
+</script>
 </body>
 </html>
